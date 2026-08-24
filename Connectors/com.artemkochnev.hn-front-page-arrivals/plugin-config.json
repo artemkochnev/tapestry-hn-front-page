@@ -1,0 +1,12 @@
+{
+  "id": "com.artemkochnev.hn-front-page-arrivals",
+  "display_name": "HN Front Page Arrivals",
+  "service_name": "Hacker News",
+  "site": "https://hacker-news.firebaseio.com",
+  "icon": "https://news.ycombinator.com/favicon.ico",
+  "default_color": "orange",
+  "item_style": "article",
+  "provides_attachments": true,
+  "minimum_app_version": "1.3",
+  "version": 3
+}
